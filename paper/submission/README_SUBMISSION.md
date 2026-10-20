@@ -48,7 +48,7 @@ cover letter and conflict-of-interest statement are standalone (`.tex`/`.txt`).
 | Abstract 150–250 words, index terms | IEEE journal template | Met (245 words; 10 index terms) |
 | Disclose AI-generated content in the acknowledgments: system, sections, extent | IEEE PSPB Operations Manual 8.2.1.B.10 | **Met**: Acknowledgment names Claude (Anthropic), the sections and the extent. **You must review and confirm it** (§3) |
 | Authors take responsibility; AI cannot be an author; significant AI use reported | arXiv policy (Jan 2023) | Met: same disclosure in the arXiv version; sole human author |
-| Preprint posted before acceptance carries IEEE's submission notice | IEEE preprint policy | **Met**: arXiv version's first-page footnote has the exact notice |
+| Preprint posted before acceptance carries IEEE's submission notice | IEEE preprint policy | arXiv v1 is posted *before* the TIFS submission, so it carries no notice. When you submit to TIFS, replace the arXiv version with one whose first page has the notice ("This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.") |
 | After acceptance: add IEEE copyright notice; after publication: add DOI / full citation | IEEE preprint policy | To do later |
 | Conflict-of-interest statement | TIFS portal | Met (in paper and as a separate file) |
 | Fonts embedded, no Type 3 | IEEE PDF requirements | Met (all fonts embedded and subset, none Type 3; checked by `pdffonts`) |
@@ -76,7 +76,7 @@ cover letter and conflict-of-interest statement are standalone (`.tex`/`.txt`).
 ## 4. arXiv steps
 
 1. Start a new submission; license: *arXiv.org perpetual, non-exclusive license*.
-2. Categories: primary **cs.CR**; cross-list **cs.CV**, **eess.IV**.
+2. Categories: primary **cs.CR**; cross-list **cs.CV**, **cs.MM** (the account can cross-list only within cs).
 3. Upload `dist/pixelroot_arxiv.tar.gz`; process; check the rendered PDF matches
    `dist/pixelroot_full.pdf` (20 pages).
 4. Paste the fields from `arxiv_metadata.txt` and the abstract from
